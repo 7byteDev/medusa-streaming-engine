@@ -47,7 +47,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 
 - **🏠 Own your infrastructure** — runs on your own Linux servers, on-prem or in any datacenter. Your streams and subscriber data never leave your estate.
 - **⚡ GPU transcoding built in** — hardware-accelerated live transcoding on NVIDIA (NVENC), Intel (Quick Sync & Arc) and AMD (VAAPI), with adaptive bitrate and reusable profile presets.
-- **🔒 Broadcast-grade protection** — multi-DRM, dynamic watermarking and logo removal keep premium content safe end to end.
+- **🔒 Broadcast-grade protection** — multi-DRM (CENC/CBCS) with automatic key rotation and a built-in ClearKey server keep premium content under your control.
 - **🌐 Scale with clustering** — one control plane, many edge nodes. Build your own private CDN and push delivery close to viewers.
 - **🖥️ Modern control panel** — a fast, responsive admin with light & dark themes — not a dated legacy UI.
 - **💶 One licence per server** — a single flat licence per server unlocks **every feature with no limits**. Priced per server — never per stream, channel or viewer.
@@ -62,7 +62,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 - Satellite / DVB input with SoftCAM (ECM) support
 - HLS, RTMP, SRT, UDP/RTP, HTTP sources
 - Capture devices (V4L2) and file sources
-- Automatic reconnection & failover
+- Automatic reconnection & offline fallback
 
 ### 🎛️ Transcoding
 - GPU-accelerated: NVIDIA NVENC · Intel Quick Sync & **Arc** · AMD VAAPI
@@ -72,7 +72,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 
 ### 🔐 Protection & DRM
 - Widevine, PlayReady & ClearKey (CENC / CBCS)
-- Dynamic forensic watermarking
+- Session watermark on the built-in player (viewer ID · IP · time)
 - Automatic key rotation
 - Logo removal (computer-vision delogo)
 
@@ -83,17 +83,17 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 - HLS & MPEG-DASH output
 - Built-in private CDN with edge nodes
 - HTTPS stream URLs (automatic Let's Encrypt)
-- Catch-up / time-shift TV
+- Time-shift (configurable live delay)
 
-### 🎬 VOD, EPG & catch-up
+### 🎬 VOD & EPG
 - Movies & series VOD library
 - EPG with automatic channel matching
 - Per-country EPG auto-load
 - Mosaic / multiview channels
 
 ### 🛠️ Operations & management
-- Resellers, users and line management
-- One-command installer, auto GPU-driver setup
+- Resellers, users & subscriber lines
+- One-command installer & systemd service
 - Clustered mass-update & version control
 - Built-in status & health monitoring
 
@@ -122,7 +122,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 
 - **IPTV / OTT operators** running their own subscriber platform
 - **Broadcasters & telcos** needing on-prem transcoding and DRM
-- **Resellers** who want their own branded panel and margins
+- **Resellers** who manage their own sub-accounts, subscriber lines and margins
 - **System integrators** building managed streaming for clients
 
 ## 🚀 Get started
