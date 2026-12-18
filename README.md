@@ -50,7 +50,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 - **🔒 Broadcast-grade protection** — multi-DRM, dynamic watermarking and logo removal keep premium content safe end to end.
 - **🌐 Scale with clustering** — one control plane, many edge nodes. Build your own private CDN and push delivery close to viewers.
 - **🖥️ Modern control panel** — a fast, responsive admin with light & dark themes — not a dated legacy UI.
-- **💶 Flat per-machine licence** — predictable pricing that scales with your hardware, not with your traffic.
+- **💶 One licence per server** — a single flat licence per server unlocks **every feature with no limits**. Priced per server — never per stream, channel or viewer.
 
 ## 🧩 Features
 
@@ -112,7 +112,8 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 | **Clustering & private CDN** | 🟢 Native | 🟡 Manual | 🟢 Provider CDN |
 | **Modern control panel** | 🟢 Fast, light & dark themes | 🔴 Dated | 🟡 Varies |
 | **Active updates** | 🟢 Signed update feed | 🔴 Often abandoned | 🟢 Managed |
-| **Pricing** | 🟢 Flat per-machine | 🟡 Per-connection | 🔴 Per-stream / per-GB |
+| **Feature access** | 🟢 All features, no limits | 🟡 Tiered / add-ons | 🟡 Metered |
+| **Pricing** | 🟢 Flat per-server | 🟡 Per-connection | 🔴 Per-stream / per-GB |
 | **Data ownership** | 🟢 100% yours | 🟢 Yours | 🔴 On vendor |
 
 <sub>Comparison is by product category, for general orientation. Capabilities of individual third-party products vary.</sub>
@@ -128,7 +129,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 
 1. **See it live** — explore the panel and features at **[medusa-engine.com](https://medusa-engine.com)**
 2. **Read the docs** — setup, system requirements and guides in the **[Knowledge Base](https://medusa-engine.com/index.php?rp=/knowledgebase)**
-3. **Pick a plan** — flat per-machine licensing, scales with your hardware
+3. **Pick a plan** — one licence per server; every feature included, no limits
 4. **Deploy** — a single installer command provisions the engine on your Linux server
 
 > 💬 Questions? Reach the team through **[medusa-engine.com](https://medusa-engine.com)**.
