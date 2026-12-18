@@ -17,7 +17,6 @@ Ingest, transcode, protect and deliver live TV and VOD at scale — the full sig
 ![GPU](.github/assets/badges/gpu.svg)
 ![DRM](.github/assets/badges/drm.svg)
 ![Licence](.github/assets/badges/licence.svg)
-![UI](.github/assets/badges/ui.svg)
 
 **[Website](https://medusa-engine.com)** · **[Features](#-features)** · **[Why Medusa](#-why-operators-choose-medusa)** · **[Comparison](#-medusa-vs-the-alternatives)** · **[Get started](#-get-started)**
 
@@ -40,7 +39,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 - **⚡ GPU transcoding built in** — hardware-accelerated live transcoding on NVIDIA (NVENC), Intel (Quick Sync & Arc) and AMD (VAAPI), with adaptive bitrate and reusable profile presets.
 - **🔒 Broadcast-grade protection** — multi-DRM, dynamic watermarking and logo removal keep premium content safe end to end.
 - **🌐 Scale with clustering** — one control plane, many edge nodes. Build your own private CDN and push delivery close to viewers.
-- **🖥️ Modern control panel** — a fast, responsive, multilingual admin with light/dark themes — not a dated legacy UI.
+- **🖥️ Modern control panel** — a fast, responsive admin with light & dark themes — not a dated legacy UI.
 - **💶 Flat per-machine licence** — predictable pricing that scales with your hardware, not with your traffic.
 
 ## 🧩 Features
@@ -101,7 +100,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 | **Multi-DRM** | 🟢 Widevine · PlayReady · ClearKey | 🔴 Rarely / add-on | 🟡 Extra cost |
 | **Watermarking & delogo** | 🟢 Built in | 🔴 No | 🟡 Limited |
 | **Clustering & private CDN** | 🟢 Native | 🟡 Manual | 🟢 Provider CDN |
-| **Modern multilingual UI** | 🟢 EN · DE · TR, light/dark | 🔴 Dated | 🟡 Varies |
+| **Modern control panel** | 🟢 Fast, light & dark themes | 🔴 Dated | 🟡 Varies |
 | **Active updates** | 🟢 Signed update feed | 🔴 Often abandoned | 🟢 Managed |
 | **Pricing** | 🟢 Flat per-machine | 🟡 Per-connection | 🔴 Per-stream / per-GB |
 | **Data ownership** | 🟢 100% yours | 🟢 Yours | 🔴 On vendor |
