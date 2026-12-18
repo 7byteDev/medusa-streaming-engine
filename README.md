@@ -9,15 +9,15 @@
 
 Ingest, transcode, protect and deliver live TV and VOD at scale — the full signal path from source to subscriber, running entirely on **your own servers**.
 
-[![Website](https://img.shields.io/badge/Website-medusa--engine.com-08B9E8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://medusa-engine.com)
-[![Documentation](https://img.shields.io/badge/Docs-Knowledge%20Base-1f2630?style=for-the-badge)](https://medusa-engine.com/index.php?rp=/knowledgebase)
-[![Status](https://img.shields.io/badge/System-Status-0f8a66?style=for-the-badge)](https://medusa-engine.com/status)
+[![Website](.github/assets/badges/website.svg)](https://medusa-engine.com)
+[![Documentation](.github/assets/badges/docs.svg)](https://medusa-engine.com/index.php?rp=/knowledgebase)
+[![Status](.github/assets/badges/status.svg)](https://medusa-engine.com/status)
 
-![Platform](https://img.shields.io/badge/Platform-Linux-111820?style=flat-square&logo=linux&logoColor=white)
-![GPU](https://img.shields.io/badge/GPU-NVIDIA%20%C2%B7%20Intel%20Arc%20%C2%B7%20AMD-76b900?style=flat-square)
-![DRM](https://img.shields.io/badge/DRM-Widevine%20%C2%B7%20PlayReady%20%C2%B7%20ClearKey-6c3fc4?style=flat-square)
-![Licence](https://img.shields.io/badge/Licence-Flat%20per--machine-08B9E8?style=flat-square)
-![i18n](https://img.shields.io/badge/UI-EN%20%C2%B7%20DE%20%C2%B7%20TR-64748b?style=flat-square)
+![Platform](.github/assets/badges/platform.svg)
+![GPU](.github/assets/badges/gpu.svg)
+![DRM](.github/assets/badges/drm.svg)
+![Licence](.github/assets/badges/licence.svg)
+![UI](.github/assets/badges/ui.svg)
 
 **[Website](https://medusa-engine.com)** · **[Features](#-features)** · **[Why Medusa](#-why-operators-choose-medusa)** · **[Comparison](#-medusa-vs-the-alternatives)** · **[Get started](#-get-started)**
 
