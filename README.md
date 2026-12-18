@@ -33,6 +33,16 @@ Ingest, transcode, protect and deliver live TV and VOD at scale — the full sig
 
 No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, your margins.
 
+## 🎬 See Medusa in action
+
+<div align="center">
+
+[![Watch the Medusa Streaming Engine opener](.github/assets/youtube-opener.jpg)](https://youtu.be/EFeJDMObN34)
+
+**[▶ Watch the 30-second opener on YouTube](https://youtu.be/EFeJDMObN34)**
+
+</div>
+
 ## ⭐ Why operators choose Medusa
 
 - **🏠 Own your infrastructure** — runs on your own Linux servers, on-prem or in any datacenter. Your streams and subscriber data never leave your estate.
