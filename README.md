@@ -10,7 +10,7 @@
 Ingest, transcode, protect and deliver live TV and VOD at scale — the full signal path from source to subscriber, running entirely on **your own servers**.
 
 [![Website](.github/assets/badges/website.svg)](https://medusa-engine.com)
-[![Documentation](.github/assets/badges/docs.svg)](https://medusa-engine.com/index.php?rp=/knowledgebase)
+[![Documentation](.github/assets/badges/docs.svg)](https://docu.medusa-engine.com)
 [![Status](.github/assets/badges/status.svg)](https://medusa-engine.com/status)
 
 ![Platform](.github/assets/badges/platform.svg)
@@ -128,7 +128,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 ## 🚀 Get started
 
 1. **See it live** — explore the panel and features at **[medusa-engine.com](https://medusa-engine.com)**
-2. **Read the docs** — setup, system requirements and guides in the **[Knowledge Base](https://medusa-engine.com/index.php?rp=/knowledgebase)**
+2. **Read the docs** — setup, system requirements and guides in the **[Documentation](https://docu.medusa-engine.com)**
 3. **Pick a plan** — one licence per server; every feature included, no limits
 4. **Deploy** — a single installer command provisions the engine on your Linux server
 
@@ -139,6 +139,7 @@ No per-stream cloud bills. No vendor lock-in. Your infrastructure, your data, yo
 **Medusa Streaming Engine** is built by **7BYTE Bilişim ve Yazılım** — a software company based in Ankara, Türkiye.
 
 - 🌐 Product: **[medusa-engine.com](https://medusa-engine.com)**
+- 📚 Documentation: **[docu.medusa-engine.com](https://docu.medusa-engine.com)**
 - 🏷️ Status page: **[medusa-engine.com/status](https://medusa-engine.com/status)**
 - 📰 Changelog: **[medusa-engine.com/changelog.php](https://medusa-engine.com/changelog.php)**
 - 🧑‍💻 Company: **[7byte.dev](https://7byte.dev)**
